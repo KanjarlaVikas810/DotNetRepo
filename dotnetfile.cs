@@ -43,6 +43,16 @@ class ComplexPatterns
 
             for (int k = 0; k < 2 * i - 1; k++)
                 Console.Write("*");
+            for (int i = 1; i <= rows; i++)
+        {
+            for (int j = 0; j < rows - i; j++)
+                Console.Write(" ");
+
+            for (int k = 0; k < 2 * i - 1; k++)
+                Console.Write("*");
+
+            Console.WriteLine();
+        }
 
             Console.WriteLine();
         }
@@ -81,6 +91,16 @@ class ComplexPatterns
         for (int i = 0; i < size; i++)
         {
             Console.WriteLine(indent + new string('#', size));
+            for (int i = 1; i <= rows; i++)
+        {
+            for (int j = 0; j < rows - i; j++)
+                Console.Write(" ");
+
+            for (int k = 0; k < 2 * i - 1; k++)
+                Console.Write("*");
+
+            Console.WriteLine();
+        }
         }
 
         DrawFractal(size - 1, level + 1); // recursive shrink
